@@ -1,0 +1,57 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="envBody" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#9061f9"/>
+<stop offset="60%" stop-color="#6d28d9"/>
+<stop offset="100%" stop-color="#4c1d95"/>
+</linearGradient>
+<linearGradient id="envFlap" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#b794f6"/>
+<stop offset="100%" stop-color="#8b5cf6"/>
+</linearGradient>
+<linearGradient id="envInner" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#5b21b6"/>
+<stop offset="100%" stop-color="#3b0764"/>
+</linearGradient>
+<linearGradient id="letterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#ffffff"/>
+<stop offset="100%" stop-color="#ede9fe"/>
+</linearGradient>
+<linearGradient id="planeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#e9d5ff"/>
+<stop offset="100%" stop-color="#8b5cf6"/>
+</linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.45"/>
+<stop offset="100%" stop-color="#c4b5fd" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<ellipse cx="220" cy="415" rx="150" ry="16" fill="#2e0a5e" opacity="0.4"/>
+
+<circle cx="230" cy="220" r="220" fill="url(#glow)"/>
+
+<path d="M300 155 Q 360 90 420 105" fill="none" stroke="#c4b5fd" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round" opacity="0.9"/>
+
+<g transform="translate(420,105) rotate(38)">
+<polygon points="0,-18 34,0 0,18 9,0" fill="url(#planeGrad)"/>
+<polygon points="0,-18 -6,0 9,0" fill="#7c3aed"/>
+<polygon points="0,18 -6,0 9,0" fill="#5b21b6"/>
+</g>
+
+<rect x="90" y="230" width="260" height="175" rx="18" fill="url(#envBody)"/>
+
+<polygon points="90,244 220,340 350,244 350,235 220,328 90,235" fill="url(#envInner)"/>
+
+<rect x="155" y="170" width="130" height="180" rx="8" fill="url(#letterGrad)"/>
+<line x1="175" y1="200" x2="265" y2="200" stroke="#ddd6fe" stroke-width="4" stroke-linecap="round"/>
+<line x1="175" y1="220" x2="265" y2="220" stroke="#ddd6fe" stroke-width="4" stroke-linecap="round"/>
+<line x1="175" y1="240" x2="230" y2="240" stroke="#ddd6fe" stroke-width="4" stroke-linecap="round"/>
+
+<polygon points="90,230 220,328 350,230 350,244 220,340 90,244" fill="url(#envFlap)"/>
+
+<polygon points="90,230 220,328 220,255" fill="#7c3aed" opacity="0.35"/>
+<polygon points="350,230 220,328 220,255" fill="#4c1d95" opacity="0.3"/>
+
+<rect x="102" y="242" width="55" height="7" rx="3.5" fill="#ffffff" opacity="0.22"/>
+</svg>
