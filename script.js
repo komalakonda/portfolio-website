@@ -125,6 +125,12 @@ let projects=[
         image:"images/portfolio",
         title:"Portfolio Website",
         description:"A personal portfolio website showcasing my skills, projects, resume, and contact details with a responsive and modern design.",
+    },
+    {
+        image:"images/aimockmcqs.png",
+        title:"AI MOCK MCQS",
+        description:"That generates personalized interview MCQs with timed quizzes and instant results.",
+        github:"https://github.com/komalakonda/AIMockMCQs",
     }
 ]
 function displayProjects(){
